@@ -1,0 +1,21 @@
+Student_ID,Name,Department,Age,Attendance,Maths,Python,Statistics
+101,Aarav,Data Science,20,92,85,88,81
+102,Diya,Data Science,21,96,91,94,89
+103,Kabir,Computer Applications,20,78,67,72,65
+104,Meera,Data Science,22,89,88,91,90
+105,Rohan,Computer Applications,21,NA,74,79,70
+106,Sara,Data Science,20,98,95,97,93
+107,Ishaan,Computer Applications,22,84,NA,76,73
+108,Anaya,Data Science,21,91,87,90,88
+109,Vihaan,Computer Applications,20,75,62,68,NA
+110,Myra,Data Science,22,94,90,92,91
+111,Arjun,Computer Applications,21,82,71,75,69
+112,Kiara,Data Science,20,97,93,96,95
+113,Reyansh,Computer Applications,22,88,80,83,78
+114,Avni,Data Science,21,90,86,89,87
+115,Aditya,Computer Applications,20,79,65,71,66
+116,Ira,Data Science,22,95,92,94,90
+117,Dev,Computer Applications,21,83,73,77,72
+118,Anika,Data Science,20,93,89,91,88
+119,Kian,Computer Applications,22,87,78,81,76
+120,Tara,Data Science,21,99,96,98,97
